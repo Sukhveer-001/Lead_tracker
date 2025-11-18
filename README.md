@@ -10,36 +10,41 @@ A modern, responsive Lead Management System built with React and Tailwind CSS. T
 ## 📸 Screenshots
 
 ### Login Page
+
 <img src="./public/assets/login.png" alt="Login Page" width="800">
 
-*Secure authentication with demo account access for quick testing*
+_Secure authentication with demo account access for quick testing_
 
 ---
 
 ### Lead Management Dashboard
+
 <img src="./public/assets/leadtable.png" alt="Lead Dashboard" width="800">
 
-*Comprehensive lead tracking with search, filter, and status management*
+_Comprehensive lead tracking with search, filter, and status management_
 
 ---
 
 ### Add New Lead Form
+
 <img src="./public/assets/leadform.png" alt="Add Lead Form" width="800">
 
-*Intuitive form to capture all lead information*
+_Intuitive form to capture all lead information_
 
 ---
 
 ### Mobile Responsive Design
+
 <img src="./public/assets/mobileleadlist.png" alt="Mobile View" width="300">
 
-*Fully optimized mobile experience with card-based layout*
+_Fully optimized mobile experience with card-based layout_
 
 ---
 
 ## ✨ Features
 
 ### 🔐 Authentication System
+
 - **Secure Login Interface** - Clean, professional login page
 - **Mock Authentication** - For demonstration and portfolio purposes
 - **Session Persistence** - Uses localStorage to maintain login state
@@ -47,18 +52,21 @@ A modern, responsive Lead Management System built with React and Tailwind CSS. T
 - **Demo Account** - One-click demo login for recruiters and visitors
 
 ### 📊 Complete Lead Management (CRUD)
+
 - ✅ **Create** - Add new leads with comprehensive information form
 - ✅ **Read** - View all leads in organized table or card layout
 - ✅ **Update** - Modify lead status with intuitive dropdown menu
 - ✅ **Delete** - Remove leads with confirmation prompt
 
 ### 🔍 Advanced Filtering & Search
+
 - **Real-time Search** - Filter leads by name, phone number, or service
 - **Status Filtering** - View leads by status (All, New, Contacted, Interested, Closed)
 - **Dynamic Results Count** - Shows filtered results vs total leads
 - **Empty States** - User-friendly messages when no results found
 
 ### 🎨 Modern UI/UX Design
+
 - **Fully Responsive** - Seamless experience across all devices
   - Desktop: Full-featured table with all columns
   - Tablet: Optimized table layout
@@ -70,6 +78,7 @@ A modern, responsive Lead Management System built with React and Tailwind CSS. T
 - **Custom Dropdown** - Built from scratch without external dependencies
 
 ### 🔄 State Management
+
 - **Context API** - Global state management for Authentication and Lead Data
 - **Persistent Storage** - Data saved to localStorage
 - **Real-time Updates** - Instant UI updates on data changes
@@ -80,25 +89,27 @@ A modern, responsive Lead Management System built with React and Tailwind CSS. T
 Try the live demo: [Lead Tracker Demo](https://lead-tracker-react.netlify.app/)
 
 **Quick Start:**
+
 1. Click **"Try Demo Account"** button on the login page
 2. Or enter any email/password to access the dashboard
 3. Explore all features without any signup required
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|------------|---------|
-| **React 18.x** | Frontend framework |
-| **React Router DOM v6** | Client-side routing |
-| **Tailwind CSS** | Utility-first styling |
-| **Lucide React** | Beautiful icon library |
-| **Context API** | State management |
-| **localStorage** | Data persistence |
-| **Vite** | Fast build tool |
+| Technology              | Purpose                |
+| ----------------------- | ---------------------- |
+| **React 18.x**          | Frontend framework     |
+| **React Router DOM v6** | Client-side routing    |
+| **Tailwind CSS**        | Utility-first styling  |
+| **Lucide React**        | Beautiful icon library |
+| **Context API**         | State management       |
+| **localStorage**        | Data persistence       |
+| **Vite**                | Fast build tool        |
 
 ## 📦 Installation & Setup
 
 ### Prerequisites
+
 - Node.js (v14 or higher)
 - npm or yarn
 
@@ -168,6 +179,7 @@ lead-tracker/
 ## 🎯 Key Features Implementation
 
 ### Authentication Flow
+
 ```
 ┌─────────────┐
 │ Login Page  │
@@ -185,6 +197,7 @@ lead-tracker/
 ```
 
 ### Lead Management Flow
+
 ```
 Add Lead → Form Validation → Context Update → localStorage → UI Refresh
 Update Status → Dropdown Change → Context Update → localStorage → UI Refresh
@@ -193,6 +206,7 @@ Search/Filter → Input Change → Filter Logic → Display Filtered Results
 ```
 
 ### Responsive Breakpoints
+
 ```
 Mobile:  < 768px  - Card layout, hamburger menu
 Tablet:  768px+   - Optimized table, collapsible menu
@@ -202,12 +216,14 @@ Desktop: 1024px+  - Full table, all features visible
 ## 📱 Responsive Design Features
 
 ### Desktop (≥768px)
+
 - ✅ Full data table with all columns
 - ✅ Horizontal navigation in header
 - ✅ Status dropdowns in table cells
 - ✅ Inline action buttons
 
 ### Mobile & Tablet (<768px)
+
 - ✅ Card-based layout for leads
 - ✅ Hamburger menu navigation
 - ✅ Stacked form fields
@@ -239,8 +255,6 @@ npm run lint         # Run ESLint for code quality checks
 5. **User-Centric Design** - Intuitive interface, smooth interactions
 6. **State Persistence** - Data saved across browser sessions
 7. **Protected Routing** - Secure navigation with authentication checks
-
-
 
 ## 🌱 Future Enhancements
 
@@ -304,6 +318,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Made with ❤️ and React**
 
-[Report Bug](https://github.com/Sukhveer-001/lead-tracker/issues) · [Request Feature](https://github.com/Sukhveer-001/lead-tracker/issues)
+[Report Bug](https://github.com/Sukhveer-001/Lead_tracker/issues) · [Request Feature](https://github.com/Sukhveer-001/Lead_tracker/issues)
 
 </div>
