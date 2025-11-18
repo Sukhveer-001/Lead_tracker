@@ -77,7 +77,7 @@ A modern, responsive Lead Management System built with React and Tailwind CSS. T
 
 ## 🚀 Live Demo
 
-Try the live demo: [Lead Tracker Demo](#) *(Add your deployed link here)*
+Try the live demo: [Lead Tracker Demo](https://lead-tracker-react.netlify.app/)
 
 **Quick Start:**
 1. Click **"Try Demo Account"** button on the login page
@@ -240,27 +240,7 @@ npm run lint         # Run ESLint for code quality checks
 6. **State Persistence** - Data saved across browser sessions
 7. **Protected Routing** - Secure navigation with authentication checks
 
-## 🚀 Deployment
 
-This project can be easily deployed to:
-
-### Vercel (Recommended)
-```bash
-npm install -g vercel
-vercel
-```
-
-### Netlify
-```bash
-npm run build
-# Drag and drop the 'dist' folder to Netlify
-```
-
-### GitHub Pages
-```bash
-# Update vite.config.js with base path
-# Run build and deploy dist folder
-```
 
 ## 🌱 Future Enhancements
 
@@ -324,6 +304,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Made with ❤️ and React**
 
-[Report Bug](https://github.com/yourusername/lead-tracker/issues) · [Request Feature](https://github.com/yourusername/lead-tracker/issues)
+[Report Bug](https://github.com/Sukhveer-001/lead-tracker/issues) · [Request Feature](https://github.com/Sukhveer-001/lead-tracker/issues)
 
 </div>
